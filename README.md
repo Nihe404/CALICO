@@ -119,7 +119,7 @@ checkpoints/                  # logistics experts, seeds 0-4
 ```bibtex
 @article{xie2026calico,
   title  = {{CALICO}: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models},
-  author = {Hengjie Xie and Qiang Chen and Hui Liu and Yi Xin and Hao Guo and Xiu Su and Yi Chen},
+  author = {Hengjie Xie and Qiang Chen and Hui Liu and Yi Xu and Hao Guo and Xiu Su and Yi Chen},
   year   = {2026},
 }
 ```
