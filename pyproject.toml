@@ -1,0 +1,21 @@
+[project]
+name = "calico"
+version = "1.0.0"
+description = "CALICO: pairwise-calibrated distributional composition of heterogeneous world models"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<2",
+    "scipy>=1.12",
+    "torch>=2.1",
+    "scikit-learn>=1.7",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["calico*"]
